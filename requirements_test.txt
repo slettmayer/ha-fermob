@@ -28,4 +28,9 @@ aiousbwatcher
 serialx
 bleak-esphome
 bleak-retry-connector
-habluetooth
+
+# The exception to letting the harness decide: pip does not apply HA's
+# package_constraints.txt, so habluetooth would float to the newest release,
+# which can drop helpers the harness's pytest plugin patches. Keep it at the
+# version HA pins for the release the harness resolves.
+habluetooth==7.1.2
